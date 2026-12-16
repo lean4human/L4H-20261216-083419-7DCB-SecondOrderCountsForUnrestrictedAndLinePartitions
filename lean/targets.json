@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-083419-7DCB-SecondOrderCountsForUnrestrictedAndLinePartitions",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "5f6fd56aac713eaf83234e12f160ae81a2a6334dfcdeebb8890fa7cb0fc4cf92",
+      "source": {
+        "revision": "d35f619a9cd0941d15ff4ce7cdf0e59e6e656000",
+        "path": "README.md",
+        "sha256": "ab93ce0699f7c972c177a95462086ab4e5301e60a5c3a4db415a299b34a66d9c",
+        "authors": [
+          "Manting Guo",
+          "Peiru Kuang",
+          "Yan Wang"
+        ],
+        "locator": "p. 18, second order asymptotics after Problem 8.2",
+        "prior_credit": "Guo, Kuang and Wang ask this in Section 8. Zixuan He answers it in Theorem 1 by proving a common expansion for the unrestricted count and the line count."
+      },
+      "reading": {
+        "en": {
+          "statement": "Fix an integer $q\\ge3$. For both unrestricted coordinate partitions and partitions into coordinate lines, let $F_d$ be the corresponding count in $[q]^d$. Does $\\log F_d/q^d-(\\log d-q+1)/q\\to0$ as $d\\to\\infty$?",
+          "title": "Second order terms for unrestricted and line partitions over larger alphabets",
+          "value": "The two absolute expansions identify a term that cancels in the logarithm of the ratio."
+        },
+        "zh": {
+          "statement": "固定整数 $q\\ge3$。对不限维数的坐标子立方体划分和只用坐标直线的划分，分别记 $[q]^d$ 中相应的划分数为 $F_d$。两种情形是否都满足 $\\log F_d/q^d-(\\log d-q+1)/q\\to0$（$d\\to\\infty$）？",
+          "title": "较大字母表上不限维数划分和直线划分的二阶项",
+          "value": "两个计数的二阶展开确定了在对数比中相消的项。"
+        }
+      }
+    }
+  }
 }

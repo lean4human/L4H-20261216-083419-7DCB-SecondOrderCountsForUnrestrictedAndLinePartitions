@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Finitely many dimensions do not affect the limit.",
+      "clause": "second",
+      "conclusion": "The normalized difference tends to zero, which is the second order expansion.",
+      "definitions": "The second order term is the logarithm of the dimension minus the alphabet size plus one, divided by the alphabet size.",
+      "dependencies": "Uses the convergence of a real sequence and the natural logarithm.",
+      "hypotheses": "The term is subtracted after dividing the logarithm by the number of words.",
+      "nonvacuity": "The difference is a real number in every dimension with a positive count.",
+      "quantifiers": "The convergence is asserted along the dimensions tending to infinity.",
+      "scope_and_credit": "The source asks for the second order asymptotics in this sentence.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The binary case is excluded, where the constant is different.",
+      "clause": "alphabet",
+      "conclusion": "Sizes below three are not claimed.",
+      "definitions": "The alphabet is the set of values of one coordinate.",
+      "dependencies": "Uses natural numbers for the alphabet size.",
+      "hypotheses": "The alphabet size is fixed before the dimension grows.",
+      "nonvacuity": "Size three occurs, so the claim is not empty.",
+      "quantifiers": "The claim is made for every fixed alphabet size of at least three.",
+      "scope_and_credit": "The source states this bound on the alphabet in the same sentence.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The two cases are exactly the two counts of the passage.",
+      "clause": "counts",
+      "conclusion": "The expansion holds for the unrestricted count and for the line count.",
+      "definitions": "The set of allowed dimensions is either all dimensions or only one.",
+      "dependencies": "Uses sets of natural numbers as the allowed dimensions.",
+      "hypotheses": "No other restriction of the dimensions is claimed.",
+      "nonvacuity": "Both sets occur, so both claims are made.",
+      "quantifiers": "Both named counts satisfy the same expansion.",
+      "scope_and_credit": "The source names the unrestricted count and the count for lines.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The scale is positive in every dimension.",
+      "clause": "scale",
+      "conclusion": "The difference at this scale tends to zero.",
+      "definitions": "The number of words is the alphabet size to the power of the dimension.",
+      "dependencies": "Uses powers and division of real numbers in the pinned Mathlib.",
+      "hypotheses": "The logarithm of the count is divided by this number.",
+      "nonvacuity": "The quotient is defined, since the count is at least one.",
+      "quantifiers": "The scale is the number of words of the cube.",
+      "scope_and_credit": "The source measures at the volume of the cube, as this row does.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "48cf93a690cdf055922216495b4e60aa6217ae44efffee0ec9d0ea8ed068f586",
+  "repository": "lean4human/L4H-20261216-083419-7DCB-SecondOrderCountsForUnrestrictedAndLinePartitions",
+  "reviewer_operation": "site-review-XM2ilClORfP9i-LOSeLOLwnpM7TKoNLmdVx7Wc5Yd-0",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The passage asks for the second order asymptotics of the counts of partitions of the larger cube, in the sentence that also asks for the quotient of the unrestricted count and the line count. The target states the second order expansion itself, for both counts named there, for every fixed alphabet size of at least three, with the limit of the normalized difference equal to zero. The quotient question has its own row.",
+  "source_digest": "ab93ce0699f7c972c177a95462086ab4e5301e60a5c3a4db415a299b34a66d9c",
+  "target_id": "proposition"
+}

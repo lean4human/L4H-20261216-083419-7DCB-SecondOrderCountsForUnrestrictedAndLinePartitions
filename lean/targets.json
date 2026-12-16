@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "5f6fd56aac713eaf83234e12f160ae81a2a6334dfcdeebb8890fa7cb0fc4cf92",
-      "source": {
-        "revision": "d35f619a9cd0941d15ff4ce7cdf0e59e6e656000",
-        "path": "README.md",
-        "sha256": "ab93ce0699f7c972c177a95462086ab4e5301e60a5c3a4db415a299b34a66d9c",
-        "authors": [
-          "Manting Guo",
-          "Peiru Kuang",
-          "Yan Wang"
-        ],
-        "locator": "p. 18, second order asymptotics after Problem 8.2",
-        "prior_credit": "Guo, Kuang and Wang ask this in Section 8. Zixuan He answers it in Theorem 1 by proving a common expansion for the unrestricted count and the line count."
-      },
       "reading": {
         "en": {
           "statement": "Fix an integer $q\\ge3$. For both unrestricted coordinate partitions and partitions into coordinate lines, let $F_d$ be the corresponding count in $[q]^d$. Does $\\log F_d/q^d-(\\log d-q+1)/q\\to0$ as $d\\to\\infty$?",
@@ -37,7 +23,45 @@
           "title": "较大字母表上不限维数划分和直线划分的二阶项",
           "value": "两个计数的二阶展开确定了在对数比中相消的项。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The alphabet is fixed and has at least three symbols.",
+        "correspondence": {
+          "conclusion": "Fix an integer $q\\ge3$. For both unrestricted coordinate partitions and partitions into coordinate lines, let $F_d$ be the corresponding count in $[q]^d$. Does $\\log F_d/q^d-(\\log d-q+1)/q\\to0$ as $d\\to\\infty$?",
+          "correspondence": "The last paragraph names the two counts explicitly. The constant is supplied by the later answer. Subtract the common second order expansion and divide by the number of words. No other set of allowed dimensions is assumed to have this expansion.",
+          "definitions": "A coordinate subcube of $[q]^d$ fixes some coordinates and leaves the others free. Its dimension is the number free. Write $f_D^{(q)}(d)$ for partitions allowing dimensions in $D$, omitting the subscript for unrestricted dimensions.",
+          "hypotheses": "A coordinate subcube of $[q]^d$ fixes some coordinates and leaves the others free. Its dimension is the number free. Write $f_D^{(q)}(d)$ for partitions allowing dimensions in $D$, omitting the subscript for unrestricted dimensions.",
+          "reviewer": "site-review-XM2ilClORfP9i-LOSeLOLwnpM7TKoNLmdVx7Wc5Yd-0",
+          "scope": "p. 18, second order asymptotics after Problem 8.2",
+          "source_statement": "Finally, Corollary 1.6 gives the leading asymptotics for partitions of [q]^{d} under fixed dimension restrictions. For every q\\geq 3 , the function r/q^{r} attains its maximum uniquely at r=1 . It remains open to determine the second-order asymptotics and to decide whether f^{(q)}(d)/f^{(q)}_{\\{1\\}}(d)=\\exp(o(q^{d})) , where f^{(q)}(d) counts unrestricted partitions of [q]^{d} ."
+        },
+        "dependencies": "Mathlib, finite sets and real arithmetic. All paper-specific definitions appear above the target.",
+        "domains": "A coordinate subcube of $[q]^d$ fixes some coordinates and leaves the others free. Its dimension is the number free. Write $f_D^{(q)}(d)$ for partitions allowing dimensions in $D$, omitting the subscript for unrestricted dimensions.",
+        "evidence": {
+          "audit_sha256": "b8820503b8c995426c07c64f0bc704124f6c6e8fa9661104a4d381c1b4943d69",
+          "owner_pull_request": 1,
+          "proposal_sha256": "48cf93a690cdf055922216495b4e60aa6217ae44efffee0ec9d0ea8ed068f586"
+        },
+        "nonvacuity": "Parallel coordinate lines tile every positive dimension.",
+        "preparer": "site-publication-d35f619a9cd0941d15ff4ce7cdf0e59e6e656000",
+        "reviewer": "site-review-XM2ilClORfP9i-LOSeLOLwnpM7TKoNLmdVx7Wc5Yd-0",
+        "source_sha256": "ab93ce0699f7c972c177a95462086ab4e5301e60a5c3a4db415a299b34a66d9c",
+        "target_digest": "5f6fd56aac713eaf83234e12f160ae81a2a6334dfcdeebb8890fa7cb0fc4cf92"
+      },
+      "source": {
+        "authors": [
+          "Manting Guo",
+          "Peiru Kuang",
+          "Yan Wang"
+        ],
+        "locator": "p. 18, second order asymptotics after Problem 8.2",
+        "path": "README.md",
+        "prior_credit": "Guo, Kuang and Wang ask this in Section 8. Zixuan He answers it in Theorem 1 by proving a common expansion for the unrestricted count and the line count.",
+        "revision": "d35f619a9cd0941d15ff4ce7cdf0e59e6e656000",
+        "sha256": "ab93ce0699f7c972c177a95462086ab4e5301e60a5c3a4db415a299b34a66d9c"
+      },
+      "state": "ready",
+      "target_digest": "5f6fd56aac713eaf83234e12f160ae81a2a6334dfcdeebb8890fa7cb0fc4cf92"
     }
   }
 }
